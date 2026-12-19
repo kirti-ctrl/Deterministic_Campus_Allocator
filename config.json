@@ -1,0 +1,16 @@
+{
+  "app_name": "Deterministic Campus Resource Allocation Agent",
+  "categories": ["Classroom", "Laboratory", "Equipment"],
+  "priorities": {
+    "Urgent": 1,
+    "High": 2,
+    "Normal": 3,
+    "Low": 4
+  },
+  "business_hours": {
+    "start": "08:00",
+    "end": "18:00",
+    "slot_minutes": 30
+  },
+  "alternative_slot_limit": 5
+}
